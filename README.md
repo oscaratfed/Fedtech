@@ -5,7 +5,6 @@ wget https://github.com/cloudflare/cloudflared/releases/latest/download/cloudfla
 
 change name:
 mv cloudflared-linux-arm64 cloudflared
-sudo mv cloudflared /usr/local/bin/
 
 make executable:
 chmod +x cloudflared
